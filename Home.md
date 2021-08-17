@@ -1,5 +1,5 @@
 # PyCAPTCHA Document 🔍
-Welcome to the PyCAPTCHA wiki!
+🙌  Welcome to the PyCAPTCHA Doc! Here i will teach you how to use PyCAPTCHA 
 > Here is a Quick Glance at the usage of PyCAPTCHA
 
 ## Training 🚀
