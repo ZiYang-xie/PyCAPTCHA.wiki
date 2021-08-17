@@ -41,6 +41,6 @@ The ```CLASS_NUM``` field refers to the output class number of the model, the de
 You can set the logger output dir in ```LOGGER``` field, it will tell you where to find the output after you training the model. Remember to check it.
 
 ### TODO
-- [x] Add Model Choice
-- [ ] Add Epoch Choice   
+- [ ] Add Model Choice
+- [x] Add Epoch Choice   
 
