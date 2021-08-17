@@ -20,6 +20,7 @@ DATASET:
 SOLVER:
   LR: 5.0e-4
   BATCH_SIZE: 256
+  EPOCH: 5
 
 LOGGER:
   CHECKPOINT_DIR: './checkpoint'
@@ -29,8 +30,8 @@ LOGGER:
 ### DATASET
 The ```DATASET``` field is about basic settings of your DATASET including dataset path and the length of it
 
-```CAPTCHA``` field is more about the CAPTCHA generator, FONT_DIR refers to the font that you want to use to generate the CAPTCHA dataset.
-the ```CLASS_NUM``` field refers to the output class number of the model, the default value of it is 36 (10 numbers and 26 lowercases)
+```CAPTCHA``` field is more about the CAPTCHA generator, ```FONT_DIR``` refers to the font that you want to use to generate the CAPTCHA dataset. ```IMG_HEIGHT``` and ```IMG_WIDTH``` is the input image size of the model.
+The ```CLASS_NUM``` field refers to the output class number of the model, the default value of it is 36 *(10 numbers and 26 lowercases)*
 . The ```CHAR_LEN``` is the length of the CAPTCHA.
 
 ### SOLVER
@@ -40,8 +41,6 @@ the ```CLASS_NUM``` field refers to the output class number of the model, the de
 You can set the logger output dir in ```LOGGER``` field, it will tell you where to find the output after you training the model. Remember to check it.
 
 ### TODO
-- [ ] Add Model Choice
+- [x] Add Model Choice
 - [ ] Add Epoch Choice   
-
-*(you can now set epoch by args, check args parser)*
 
