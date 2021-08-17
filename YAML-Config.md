@@ -26,4 +26,22 @@ LOGGER:
   LOG_DIR: './logs'
 ```
 
-The ```DATASET``` field ...TODO
+### DATASET
+The ```DATASET``` field is about basic settings of your DATASET including dataset path and the length of it
+
+```CAPTCHA``` field is more about the CAPTCHA generator, FONT_DIR refers to the font that you want to use to generate the CAPTCHA dataset.
+the ```CLASS_NUM``` field refers to the output class number of the model, the default value of it is 36 (10 numbers and 26 lowercases)
+. The ```CHAR_LEN``` is the length of the CAPTCHA.
+
+### SOLVER
+```SOLVER``` field is related to the network model, now, it has two sub-fields ```LR``` learning rate (default=5e-4) and ```BATCH_SIZE``` batch size(default=256), you can modify them to do your own experiment.
+
+### LOGGER
+You can set the logger output dir in ```LOGGER``` field, it will tell you where to find the output after you training the model. Remember to check it.
+
+### TODO
+- [ ] Add Model Choice
+- [ ] Add Epoch Choice   
+
+*(you can now set epoch by args, check args parser)*
+
