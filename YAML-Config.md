@@ -1,4 +1,4 @@
-# PyCAPTCHA Document 📃
+# YAML file 📃
 🙌  Welcome to the PyCAPTCHA Doc! Here i will teach you how to use PyCAPTCHA  
 As you can see, there is many configs that you can modify for your own project, let's have a look.  
 
