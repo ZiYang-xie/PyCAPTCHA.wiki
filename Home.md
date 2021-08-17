@@ -5,6 +5,7 @@
 ## Training 🚀
 ### Step1: Set the Config file
 Check out the yaml file  
+*check out the ```yaml config``` WIKI for details*
 ```yaml
 DATASET:
   DATASET_DIR: './dataset'
