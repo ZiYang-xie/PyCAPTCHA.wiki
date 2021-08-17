@@ -33,7 +33,7 @@ python utils/captcha_generater.py
 ```shell
 python launcher.py --exp_name "my_exp" # Start Training
 ```
-*check out the ```arg parsers``` WIKI for details*
+*check out the ```Arg parser``` WIKI for details*
 
 > The tensorboard and ckpt file will save at ```logs```
 
@@ -42,7 +42,7 @@ python launcher.py --exp_name "my_exp" # Start Training
 ```shell
 python test.py --ckpt "your_ckpt"  # Start Testing
 ```
-*check out the ```arg parsers``` WIKI for details*
+*check out the ```Arg parser``` WIKI for details*
 
 ## Predicting 🔬
 ```shell
